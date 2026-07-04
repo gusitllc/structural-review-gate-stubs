@@ -1,0 +1,13 @@
+{
+  "name": "structural-review-gate-stubs",
+  "description": "Capability-by-provisioning: turning a human security-review checkpoint into a runtime type-level invariant whose dangerous paths are provably unexecutable until a vetted artifact is present",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "fail-closed-security",
+    "licensing",
+    "billing-webhooks"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

@@ -1,0 +1,27 @@
+{
+  "name": "structural-review-gate-stubs",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: Capability-by-provisioning: turning a human security-review checkpoint into a runtime type-level invariant whose dangerous paths are provably unexecutable until a vetted artifact is present",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/structural-review-gate-stubs",
+  "keywords": [
+    "fail-closed",
+    "capability-by-provisioning",
+    "typed security gate",
+    "Ed25519 entitlement token",
+    "webhook signature verification",
+    "secret provisioning",
+    "defensive publication",
+    "license key hashing"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

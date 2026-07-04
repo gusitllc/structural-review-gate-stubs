@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Structural Review-Gate Stubs: Security Capabilities Shipped as Typed Fail-Closed Throwing Stubs Activated Only by Vetted-Handle/Key Presence"
+abstract: >-
+  This defensive publication discloses a software mechanism, "Structural Review-Gate Stubs," in which a security-critical capability is shipped as a typed, fail-closed throwing stub whose activation gate is the presence of a vetted provisioning artifact — an injected cryptographic handle, a parseable signing key, or a real payment secret — rather than a boolean feature flag. Absence of the artifact is detected at the point of use and answered with a single typed error (a gate error carrying a stable gate identifier), which a transport boundary maps to an honest 503 with the authorization decision computed but issuance deferred. Because the dangerous branch does not exist in code — there is no fallback to a fake-secure local hash, no signer that forges without a real key, no charge path that runs on a placeholder — the capability is deployable, type-checkable, and reviewable while remaining provably unexecutable until provisioning. Gate state is observable non-secretly. We describe three concrete gates (key hashing, Ed25519 entitlement signing, and a Stripe-style money path with always-on signature verification and a replay window), give a data model, a worked example, a prior-art delta versus feature flags and secret managers, and enabling claims, establishing dated public prior art. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - fail-closed
+  - capability-by-provisioning
+  - typed security gate
+  - Ed25519 entitlement token
+  - webhook signature verification
+  - secret provisioning
+  - defensive publication
+  - license key hashing
+repository-code: "https://github.com/gusitllc/structural-review-gate-stubs"
